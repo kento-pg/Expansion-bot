@@ -1,0 +1,48 @@
+name: Expansion Scan
+
+on:
+  schedule:
+    - cron: '0 22 * * *'   # 05:00 WIB (UTC+7) every day
+  workflow_dispatch:        # manual trigger from GitHub UI
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cache pip
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+          restore-keys: ${{ runner.os }}-pip-
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Create report directory
+        run: mkdir -p reports
+
+      - name: Run expansion scan
+        env:
+          NOTION_TOKEN:              ${{ secrets.NOTION_TOKEN }}
+          NOTION_EXPANSION_PAGE_ID:  ${{ secrets.NOTION_EXPANSION_PAGE_ID }}
+          FMP_API_KEY:               ${{ secrets.FMP_API_KEY }}
+        run: python expansion_agent.py
+
+      - name: Upload report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: expansion-report-${{ github.run_id }}
+          path: reports/
+          retention-days: 30

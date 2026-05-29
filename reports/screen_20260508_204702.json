@@ -1,0 +1,506 @@
+[
+  {
+    "ticker": "AAPL",
+    "market": "US",
+    "timestamp": "2026-05-08T20:46:50.185584",
+    "info": {
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "industry": "Consumer Electronics",
+      "currency": "USD",
+      "price": 293.41
+    },
+    "analysis": {
+      "valuation": {
+        "pe_trailing": 35.56,
+        "pe_forward": 30.69,
+        "pb": 48.92,
+        "ps": 9.55,
+        "ev_ebitda": 26.49,
+        "ev_revenue": 9.388,
+        "peg": 1.63,
+        "graham_number": 33.37,
+        "upside_to_graham_pct": -88.63,
+        "market_cap": 4309417197568.0
+      },
+      "profitability": {
+        "gross_margin_pct": 47.86,
+        "operating_margin_pct": null,
+        "net_margin_pct": 27.15,
+        "fcf_margin_pct": 22.39,
+        "roe_pct": 141.47,
+        "roa_pct": 26.23,
+        "roic_pct": null,
+        "asset_turnover": null
+      },
+      "solvency": {
+        "current_ratio": null,
+        "quick_ratio": null,
+        "cash_ratio": null,
+        "debt_to_equity": null,
+        "debt_to_ebitda": 0.53,
+        "interest_coverage": null,
+        "altman_z_score": null,
+        "altman_zone": "unknown",
+        "total_debt": 84710998016.0,
+        "working_capital": null
+      },
+      "growth": {
+        "revenue_growth_yoy_pct": 16.6,
+        "revenue_cagr_3yr_pct": null,
+        "revenue_cagr_5yr_pct": null,
+        "eps_growth_yoy_pct": 21.8,
+        "eps_cagr_3yr_pct": null,
+        "eps_cagr_5yr_pct": null,
+        "fcf_cagr_3yr_pct": null,
+        "fcf_cagr_5yr_pct": null,
+        "earnings_surprise_pct": -13.7
+      },
+      "fraud": {
+        "beneish": {
+          "m_score": null,
+          "flag": "insufficient_data",
+          "components": {
+            "DSRI": null,
+            "GMI": null,
+            "AQI": null,
+            "SGI": null,
+            "DEPI": null,
+            "SGAI": null,
+            "LVGI": null,
+            "TATA": null
+          }
+        },
+        "sloan_accrual": {
+          "accrual_ratio": null,
+          "flag": "insufficient_data"
+        },
+        "receivables": {
+          "flag": "insufficient_data"
+        },
+        "inventory": {
+          "flag": "insufficient_data"
+        },
+        "fraud_flags": 0,
+        "overall_risk": "LOW"
+      },
+      "historical": {
+        "vs_own_history": {},
+        "vs_index": {
+          "1y": {
+            "stock_return_pct": 49.17,
+            "index_return_pct": 30.2,
+            "alpha_pct": 18.97
+          },
+          "3y": {
+            "stock_return_pct": 71.51,
+            "index_return_pct": 78.21,
+            "alpha_pct": -6.7
+          },
+          "5y": {
+            "stock_return_pct": 137.05,
+            "index_return_pct": 76.07,
+            "alpha_pct": 60.98
+          }
+        }
+      }
+    },
+    "score": {
+      "composite_score": 62.8,
+      "signal": "HOLD",
+      "breakdown": {
+        "valuation": 11.7,
+        "profitability": 95.0,
+        "growth": 68.1,
+        "solvency": 50.0,
+        "fraud": 100
+      },
+      "weights": {
+        "valuation": 0.25,
+        "profitability": 0.25,
+        "growth": 0.2,
+        "solvency": 0.15,
+        "fraud": 0.15
+      }
+    },
+    "peers": {}
+  },
+  {
+    "ticker": "MSFT",
+    "market": "US",
+    "timestamp": "2026-05-08T20:46:54.803822",
+    "info": {
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "currency": "USD",
+      "price": 418.005
+    },
+    "analysis": {
+      "valuation": {
+        "pe_trailing": 24.9,
+        "pe_forward": 21.6,
+        "pb": 7.49,
+        "ps": 9.76,
+        "ev_ebitda": 17.2,
+        "ev_revenue": 9.969,
+        "peg": 1.06,
+        "graham_number": 145.16,
+        "upside_to_graham_pct": -65.27,
+        "market_cap": 3105122942976.0
+      },
+      "profitability": {
+        "gross_margin_pct": 68.31,
+        "operating_margin_pct": null,
+        "net_margin_pct": 39.34,
+        "fcf_margin_pct": 11.63,
+        "roe_pct": 34.01,
+        "roa_pct": 14.81,
+        "roic_pct": null,
+        "asset_turnover": null
+      },
+      "solvency": {
+        "current_ratio": null,
+        "quick_ratio": null,
+        "cash_ratio": null,
+        "debt_to_equity": null,
+        "debt_to_ebitda": 0.68,
+        "interest_coverage": null,
+        "altman_z_score": null,
+        "altman_zone": "unknown",
+        "total_debt": 125431996416.0,
+        "working_capital": null
+      },
+      "growth": {
+        "revenue_growth_yoy_pct": 18.3,
+        "revenue_cagr_3yr_pct": null,
+        "revenue_cagr_5yr_pct": null,
+        "eps_growth_yoy_pct": 23.4,
+        "eps_cagr_3yr_pct": null,
+        "eps_cagr_5yr_pct": null,
+        "fcf_cagr_3yr_pct": null,
+        "fcf_cagr_5yr_pct": null,
+        "earnings_surprise_pct": -13.25
+      },
+      "fraud": {
+        "beneish": {
+          "m_score": null,
+          "flag": "insufficient_data",
+          "components": {
+            "DSRI": null,
+            "GMI": null,
+            "AQI": null,
+            "SGI": null,
+            "DEPI": null,
+            "SGAI": null,
+            "LVGI": null,
+            "TATA": null
+          }
+        },
+        "sloan_accrual": {
+          "accrual_ratio": null,
+          "flag": "insufficient_data"
+        },
+        "receivables": {
+          "flag": "insufficient_data"
+        },
+        "inventory": {
+          "flag": "insufficient_data"
+        },
+        "fraud_flags": 0,
+        "overall_risk": "LOW"
+      },
+      "historical": {
+        "vs_own_history": {},
+        "vs_index": {
+          "1y": {
+            "stock_return_pct": -3.89,
+            "index_return_pct": 30.2,
+            "alpha_pct": -34.09
+          },
+          "3y": {
+            "stock_return_pct": 38.61,
+            "index_return_pct": 78.21,
+            "alpha_pct": -39.6
+          },
+          "5y": {
+            "stock_return_pct": 76.2,
+            "index_return_pct": 76.07,
+            "alpha_pct": 0.13
+          }
+        }
+      }
+    },
+    "score": {
+      "composite_score": 64.2,
+      "signal": "HOLD",
+      "breakdown": {
+        "valuation": 28.7,
+        "profitability": 80.7,
+        "growth": 71.5,
+        "solvency": 50.0,
+        "fraud": 100
+      },
+      "weights": {
+        "valuation": 0.25,
+        "profitability": 0.25,
+        "growth": 0.2,
+        "solvency": 0.15,
+        "fraud": 0.15
+      }
+    },
+    "peers": {}
+  },
+  {
+    "ticker": "GOOGL",
+    "market": "US",
+    "timestamp": "2026-05-08T20:46:58.327528",
+    "info": {
+      "name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "currency": "USD",
+      "price": 399.87
+    },
+    "analysis": {
+      "valuation": {
+        "pe_trailing": 30.55,
+        "pe_forward": 27.64,
+        "pb": 11.64,
+        "ps": 11.47,
+        "ev_ebitda": 29.7,
+        "ev_revenue": 11.34,
+        "peg": 0.37,
+        "graham_number": 100.59,
+        "upside_to_graham_pct": -74.84,
+        "market_cap": 4844964806656.0
+      },
+      "profitability": {
+        "gross_margin_pct": 60.37,
+        "operating_margin_pct": null,
+        "net_margin_pct": 37.92,
+        "fcf_margin_pct": 6.5,
+        "roe_pct": 38.88,
+        "roa_pct": 14.64,
+        "roic_pct": null,
+        "asset_turnover": null
+      },
+      "solvency": {
+        "current_ratio": null,
+        "quick_ratio": null,
+        "cash_ratio": null,
+        "debt_to_equity": null,
+        "debt_to_ebitda": 0.59,
+        "interest_coverage": null,
+        "altman_z_score": null,
+        "altman_zone": "unknown",
+        "total_debt": 95875997696.0,
+        "working_capital": null
+      },
+      "growth": {
+        "revenue_growth_yoy_pct": 21.8,
+        "revenue_cagr_3yr_pct": null,
+        "revenue_cagr_5yr_pct": null,
+        "eps_growth_yoy_pct": 82.0,
+        "eps_cagr_3yr_pct": null,
+        "eps_cagr_5yr_pct": null,
+        "fcf_cagr_3yr_pct": null,
+        "fcf_cagr_5yr_pct": null,
+        "earnings_surprise_pct": -9.5
+      },
+      "fraud": {
+        "beneish": {
+          "m_score": null,
+          "flag": "insufficient_data",
+          "components": {
+            "DSRI": null,
+            "GMI": null,
+            "AQI": null,
+            "SGI": null,
+            "DEPI": null,
+            "SGAI": null,
+            "LVGI": null,
+            "TATA": null
+          }
+        },
+        "sloan_accrual": {
+          "accrual_ratio": null,
+          "flag": "insufficient_data"
+        },
+        "receivables": {
+          "flag": "insufficient_data"
+        },
+        "inventory": {
+          "flag": "insufficient_data"
+        },
+        "fraud_flags": 0,
+        "overall_risk": "LOW"
+      },
+      "historical": {
+        "vs_own_history": {},
+        "vs_index": {
+          "1y": {
+            "stock_return_pct": 160.01,
+            "index_return_pct": 30.2,
+            "alpha_pct": 129.81
+          },
+          "3y": {
+            "stock_return_pct": 274.1,
+            "index_return_pct": 78.21,
+            "alpha_pct": 195.89
+          },
+          "5y": {
+            "stock_return_pct": 251.74,
+            "index_return_pct": 76.07,
+            "alpha_pct": 175.67
+          }
+        }
+      }
+    },
+    "score": {
+      "composite_score": 65.0,
+      "signal": "HOLD",
+      "breakdown": {
+        "valuation": 22.9,
+        "profitability": 75.4,
+        "growth": 89.8,
+        "solvency": 50.0,
+        "fraud": 100
+      },
+      "weights": {
+        "valuation": 0.25,
+        "profitability": 0.25,
+        "growth": 0.2,
+        "solvency": 0.15,
+        "fraud": 0.15
+      }
+    },
+    "peers": {}
+  },
+  {
+    "ticker": "NVDA",
+    "market": "US",
+    "timestamp": "2026-05-08T20:47:02.410880",
+    "info": {
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "currency": "USD",
+      "price": 216.89
+    },
+    "analysis": {
+      "valuation": {
+        "pe_trailing": 44.17,
+        "pe_forward": 19.22,
+        "pb": 33.51,
+        "ps": 24.4,
+        "ev_ebitda": 38.19,
+        "ev_revenue": 23.564,
+        "peg": 0.46,
+        "graham_number": 26.74,
+        "upside_to_graham_pct": -87.67,
+        "market_cap": 5268959657984.0
+      },
+      "profitability": {
+        "gross_margin_pct": 71.07,
+        "operating_margin_pct": null,
+        "net_margin_pct": 55.6,
+        "fcf_margin_pct": 26.92,
+        "roe_pct": 101.48,
+        "roa_pct": 51.19,
+        "roic_pct": null,
+        "asset_turnover": null
+      },
+      "solvency": {
+        "current_ratio": null,
+        "quick_ratio": null,
+        "cash_ratio": null,
+        "debt_to_equity": null,
+        "debt_to_ebitda": 0.09,
+        "interest_coverage": null,
+        "altman_z_score": null,
+        "altman_zone": "unknown",
+        "total_debt": 11411999744.0,
+        "working_capital": null
+      },
+      "growth": {
+        "revenue_growth_yoy_pct": 73.2,
+        "revenue_cagr_3yr_pct": null,
+        "revenue_cagr_5yr_pct": null,
+        "eps_growth_yoy_pct": 95.6,
+        "eps_cagr_3yr_pct": null,
+        "eps_cagr_5yr_pct": null,
+        "fcf_cagr_3yr_pct": null,
+        "fcf_cagr_5yr_pct": null,
+        "earnings_surprise_pct": -56.49
+      },
+      "fraud": {
+        "beneish": {
+          "m_score": null,
+          "flag": "insufficient_data",
+          "components": {
+            "DSRI": null,
+            "GMI": null,
+            "AQI": null,
+            "SGI": null,
+            "DEPI": null,
+            "SGAI": null,
+            "LVGI": null,
+            "TATA": null
+          }
+        },
+        "sloan_accrual": {
+          "accrual_ratio": null,
+          "flag": "insufficient_data"
+        },
+        "receivables": {
+          "flag": "insufficient_data"
+        },
+        "inventory": {
+          "flag": "insufficient_data"
+        },
+        "fraud_flags": 0,
+        "overall_risk": "LOW"
+      },
+      "historical": {
+        "vs_own_history": {},
+        "vs_index": {
+          "1y": {
+            "stock_return_pct": 84.84,
+            "index_return_pct": 30.2,
+            "alpha_pct": 54.64
+          },
+          "3y": {
+            "stock_return_pct": 644.72,
+            "index_return_pct": 78.21,
+            "alpha_pct": 566.51
+          },
+          "5y": {
+            "stock_return_pct": 1425.17,
+            "index_return_pct": 76.07,
+            "alpha_pct": 1349.1
+          }
+        }
+      }
+    },
+    "score": {
+      "composite_score": 71.7,
+      "signal": "BUY",
+      "breakdown": {
+        "valuation": 16.9,
+        "profitability": 100.0,
+        "growth": 100.0,
+        "solvency": 50.0,
+        "fraud": 100
+      },
+      "weights": {
+        "valuation": 0.25,
+        "profitability": 0.25,
+        "growth": 0.2,
+        "solvency": 0.15,
+        "fraud": 0.15
+      }
+    },
+    "peers": {}
+  }
+]
